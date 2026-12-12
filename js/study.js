@@ -23,6 +23,20 @@
     `session_${session.session_id}.json`, JSON.stringify(session), "application/json");
   const warnBeforeLeaving = (e) => e.preventDefault();
 
+  // Phones and tablets stop here, before consent. A touchscreen laptop passes because it also has a trackpad.
+  // The name check is needed too: some Android phones claim to have a mouse.
+  const hasMouse = matchMedia("(any-hover: hover) and (any-pointer: fine)").matches;
+  if (!hasMouse || /Android|iPhone|iPod|Mobi/i.test(navigator.userAgent)) {
+    const root = document.getElementById("study");
+    root.innerHTML = `<div class="page"><h1>Please use a computer</h1>
+      <p>This study needs a laptop or desktop computer with a mouse or trackpad. It does not work on phones or tablets.</p>
+      <p>To take part, open this address on a computer:</p>
+      <p class="address"></p>
+      <p>Nothing has been recorded.</p></div>`;
+    root.querySelector(".address").textContent = location.host + location.pathname;
+    return;
+  }
+
   const jsPsych = initJsPsych({
     display_element: "study",
     on_finish: () => { if (session.completed_at) finish(); },

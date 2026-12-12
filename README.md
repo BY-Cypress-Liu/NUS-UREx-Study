@@ -1,7 +1,7 @@
 # Spotlight study
 
 Open `index.html` in Chrome or Edge to take the study. Open `replay.html` to check recordings.
-Nothing needs installing.
+Nothing needs installing. Taking the study needs a computer with a mouse or trackpad; phones and tablets see a message instead.
 
 ## Where things are
 

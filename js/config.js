@@ -1,6 +1,6 @@
 // Every setting you are likely to tune during piloting is here.
 window.STUDY_CONFIG = {
-  version: "0.2.0",
+  version: "0.2.1",
   // Display size in CSS pixels. Keep it fixed for everyone. Stimuli should be 4:3.
   stage: { width: 800, height: 600 },
   // Spotlight: fully sharp out to `core` (0-1) of the radius, then fades to blurred.

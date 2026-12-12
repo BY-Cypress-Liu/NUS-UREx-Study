@@ -1,8 +1,9 @@
-body { margin: 0; background: #f4f5f6; color: #191919; }
+body { margin: 0; background: #f4f5f6; color: #191919; font: 18px/1.6 "Open Sans", Arial, sans-serif; }
 #study { min-height: 100vh; }
 .page { max-width: 620px; margin: 0 auto; padding: 24px; text-align: left; }
 .page h1, .page h2 { line-height: 1.25; }
 .draft { padding: 10px 14px; background: #fff3d1; border-radius: 6px; }
+.address { font-weight: 700; overflow-wrap: anywhere; }
 .jspsych-btn { font-size: 16px; }
 .jspsych-btn:focus-visible { outline: 3px solid #257de0; outline-offset: 2px; }
 .scale-ends { display: flex; justify-content: space-between; gap: 32px; color: #555; font-size: 16px; }
