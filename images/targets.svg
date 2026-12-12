@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="Arial, Helvetica, sans-serif"><rect width="1200" height="900" fill="#eef1f3"/>
+<circle cx='120' cy='120' r='70' fill='#fff' stroke='#257de0' stroke-width='10'/><text x='120' y='144' font-size='68' font-weight='700' text-anchor='middle' fill='#191919'>1</text>
+<circle cx='1080' cy='120' r='70' fill='#fff' stroke='#257de0' stroke-width='10'/><text x='1080' y='144' font-size='68' font-weight='700' text-anchor='middle' fill='#191919'>2</text>
+<circle cx='600' cy='450' r='70' fill='#fff' stroke='#257de0' stroke-width='10'/><text x='600' y='474' font-size='68' font-weight='700' text-anchor='middle' fill='#191919'>3</text>
+<circle cx='120' cy='780' r='70' fill='#fff' stroke='#257de0' stroke-width='10'/><text x='120' y='804' font-size='68' font-weight='700' text-anchor='middle' fill='#191919'>4</text>
+<circle cx='1080' cy='780' r='70' fill='#fff' stroke='#257de0' stroke-width='10'/><text x='1080' y='804' font-size='68' font-weight='700' text-anchor='middle' fill='#191919'>5</text>
+</svg>

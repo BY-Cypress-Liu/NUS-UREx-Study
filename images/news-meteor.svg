@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="900" fill="#fff"/>
+<circle cx="84" cy="74" r="28" fill="#39424e"/><text x="130" y="86" font-size="34" font-weight="700" fill="#39424e">Northfield Observatory Bulletin (fictional)</text>
+<text x="56" y="208" font-size="60" font-weight="700" fill="#111">Astronomers record unusually</text><text x="56" y="282" font-size="60" font-weight="700" fill="#111">bright meteor over desert</text>
+<svg x="48" y="342" width="1104" height="486" viewBox="0 0 1104 486"><rect width="1104" height="486" fill="#141c3a"/><path d="M0 486V390Q280 310 560 390T1104 370V486Z" fill="#8a6239"/><path d="M780 70L420 250" stroke="#ffe9a8" stroke-width="12" stroke-linecap="round"/><circle cx="420" cy="250" r="22" fill="#fff"/><g fill="#fff"><circle cx="120" cy="80" r="4"/><circle cx="260" cy="170" r="3"/><circle cx="620" cy="60" r="4"/><circle cx="900" cy="200" r="4"/><circle cx="1020" cy="90" r="3"/></g></svg>
+<text x="56" y="872" font-size="24" fill="#666">Placeholder item for testing. Not real news.</text>
+</svg>

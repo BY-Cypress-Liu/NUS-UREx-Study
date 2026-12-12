@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="900" fill="#fff"/>
+<circle cx="84" cy="74" r="28" fill="#39424e"/><text x="130" y="86" font-size="34" font-weight="700" fill="#39424e">ViralAlert24 (fictional)</text>
+<text x="56" y="208" font-size="60" font-weight="700" fill="#111">Thousands FLEE as “monster</text><text x="56" y="282" font-size="60" font-weight="700" fill="#111">wave” swallows seaside town</text>
+<svg x="48" y="342" width="1104" height="486" viewBox="0 0 1104 486"><rect width="1104" height="486" fill="#7c8794"/><path d="M0 486V120Q200 10 380 130Q470 210 380 260Q520 300 560 486Z" fill="#1f5672"/><path d="M0 120Q200 10 380 130Q470 210 380 260" stroke="#fff" stroke-width="20" fill="none"/><path d="M660 486V350l60-50 60 50V486ZM810 486V320l70-60 70 60V486ZM980 486V370l50-40 50 40V486Z" fill="#c9a27c"/></svg>
+<text x="56" y="872" font-size="24" fill="#666">Placeholder item for testing. Not real news.</text>
+</svg>

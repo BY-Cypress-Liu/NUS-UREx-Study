@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recording replay</title>
+  <link rel="stylesheet" href="css/replay.css">
+</head>
+<body>
+<main>
+  <h1>Recording replay</h1>
+  <div class="bar">
+    <label class="file">Open recording files<input type="file" id="files" accept=".json" multiple></label>
+    <button type="button" id="local">Load sessions from this browser</button>
+    <span id="message" role="status"></span>
+  </div>
+  <div id="viewer" hidden>
+    <div class="bar">
+      <label>Session <select id="session"></select></label>
+      <label>Image <select id="trial"></select></label>
+      <label><input type="radio" name="mode" value="path" checked> Path</label>
+      <label><input type="radio" name="mode" value="heat"> Heatmap</label>
+      <label><input type="radio" name="mode" value="all"> Heatmap, all sessions</label>
+      <label><input type="checkbox" id="boxes"> Show regions</label>
+    </div>
+    <div class="layout">
+      <div class="view">
+        <div class="picture"><img id="photo" alt="Image shown in this trial"><canvas id="overlay"></canvas></div>
+        <div class="under" id="player">
+          <button type="button" id="play">Play</button>
+          <input type="range" id="scrub" min="0" step="any" aria-label="Time">
+          <span id="clock"></span>
+          <select id="speed" aria-label="Speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+        </div>
+        <div class="under" id="legend" hidden><span>Less time</span><span class="ramp"></span><span>More time</span><span class="note" id="count"></span></div>
+      </div>
+      <aside>
+        <h2>Time by region, this session</h2>
+        <table><thead><tr><th>Region</th><th>Time</th><th>Share</th></tr></thead><tbody id="rows"></tbody></table>
+        <dl id="facts"></dl>
+        <p class="note">Regions use the centre of the spotlight. Shares leave out time when the mouse was off the image.</p>
+        <button type="button" id="csv">Export all loaded sessions as CSV</button>
+      </aside>
+    </div>
+  </div>
+</main>
+<script src="js/stimuli.js"></script>
+<script src="js/store.js"></script>
+<script src="js/analysis.js"></script>
+<script src="js/replay.js"></script>
+</body>
+</html>

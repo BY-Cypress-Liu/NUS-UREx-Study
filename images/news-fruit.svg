@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="900" fill="#fff"/>
+<circle cx="84" cy="74" r="28" fill="#39424e"/><text x="130" y="86" font-size="34" font-weight="700" fill="#39424e">HealthBuzz Daily (fictional)</text>
+<text x="56" y="208" font-size="60" font-weight="700" fill="#111">Doctors STUNNED: one fruit</text><text x="56" y="282" font-size="60" font-weight="700" fill="#111">“erases” ageing overnight!</text>
+<svg x="48" y="342" width="1104" height="486" viewBox="0 0 1104 486"><rect width="1104" height="486" fill="#f7e3c4"/><rect y="380" width="1104" height="106" fill="#b98a5a"/><circle cx="552" cy="250" r="140" fill="#d8352a"/><path d="M552 120Q560 70 600 50" stroke="#5b3a1e" stroke-width="14" fill="none"/><path d="M600 90Q670 40 720 90Q660 130 600 90" fill="#3f8f3a"/><circle cx="500" cy="200" r="26" fill="#f0a39d"/></svg>
+<text x="56" y="872" font-size="24" fill="#666">Placeholder item for testing. Not real news.</text>
+</svg>

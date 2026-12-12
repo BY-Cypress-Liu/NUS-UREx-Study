@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="900" fill="#fff"/>
+<circle cx="84" cy="74" r="28" fill="#39424e"/><text x="130" y="86" font-size="34" font-weight="700" fill="#39424e">Harbour Daily (fictional)</text>
+<text x="56" y="208" font-size="60" font-weight="700" fill="#111">City reopens coastal bridge</text><text x="56" y="282" font-size="60" font-weight="700" fill="#111">after two-year repair</text>
+<svg x="48" y="342" width="1104" height="486" viewBox="0 0 1104 486"><rect width="1104" height="486" fill="#bcd9ea"/><rect y="330" width="1104" height="156" fill="#4f86a3"/><path d="M0 290H1104" stroke="#555" stroke-width="18"/><path d="M300 90V400M800 90V400" stroke="#a04432" stroke-width="26"/><path d="M0 280Q150 250 300 100Q550 400 800 100Q950 250 1104 280" fill="none" stroke="#a04432" stroke-width="9"/><rect x="480" y="255" width="80" height="26" rx="6" fill="#f1c232"/></svg>
+<text x="56" y="872" font-size="24" fill="#666">Placeholder item for testing. Not real news.</text>
+</svg>

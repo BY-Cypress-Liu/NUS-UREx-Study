@@ -1,0 +1,23 @@
+body { margin: 0; background: #f4f5f6; color: #191919; }
+#study { min-height: 100vh; }
+.page { max-width: 620px; margin: 0 auto; padding: 24px; text-align: left; }
+.page h1, .page h2 { line-height: 1.25; }
+.draft { padding: 10px 14px; background: #fff3d1; border-radius: 6px; }
+.jspsych-btn { font-size: 16px; }
+.jspsych-btn:focus-visible { outline: 3px solid #257de0; outline-offset: 2px; }
+.scale-ends { display: flex; justify-content: space-between; gap: 32px; color: #555; font-size: 16px; }
+
+.spot-trial { margin: 0 auto; }
+.spot-stage { position: relative; overflow: hidden; background: #d4d7da; user-select: none; touch-action: none; }
+.spot-stage.is-viewing { cursor: none; }
+.spot-start { position: absolute; inset: 0; margin: auto; width: 120px; height: 48px; }
+.spot-images img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; pointer-events: none; max-width: none; }
+/* A blur fades out at the image edge, so a slightly enlarged copy sits underneath to fill it. */
+.spot-under { filter: blur(var(--blur)); transform: scale(1.03); }
+.spot-blur { filter: blur(var(--blur)); }
+.spot-sharp {
+  opacity: 0;
+  -webkit-mask-image: radial-gradient(circle var(--r) at var(--x, 50%) var(--y, 50%), #000 var(--core), transparent 100%);
+  mask-image: radial-gradient(circle var(--r) at var(--x, 50%) var(--y, 50%), #000 var(--core), transparent 100%);
+}
+.spot-hint { margin: 8px 0 0; height: 28px; font-size: 16px; color: #444; }
