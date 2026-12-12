@@ -10,5 +10,5 @@ window.STUDY_CONFIG = {
   scale: 7,
   // Where finished sessions are sent. Paste the web app URL from receiver/SETUP.md between the quotes.
   // While this is empty, the data file downloads to the participant's computer instead.
-  uploadUrl: "",
+  uploadUrl: "https://script.google.com/macros/s/AKfycbwC8ubMDLsDHio1xtlexPry7rdsHKUmuORyr9PzgGFEVNzTAbw82m1X1Jrq6gXaaIkPZg/exec",
 };
